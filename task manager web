@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Task Manager</title>
+</head>
+<body>
+
+<h2>Task Manager</h2>
+
+<input id="taskInput" placeholder="Enter task">
+<button onclick="addTask()">Add</button>
+
+<ul id="list"></ul>
+
+<script>
+function addTask() {
+    let task = document.getElementById("taskInput").value;
+    let li = document.createElement("li");
+    li.innerText = task;
+    document.getElementById("list").appendChild(li);
+}
+</script>
+
+</body>
+</html>
